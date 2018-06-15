@@ -1,1 +1,1 @@
-Welcome to the FYI wiki!
+FYI
