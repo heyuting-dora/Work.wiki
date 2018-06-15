@@ -1,3 +1,5 @@
+[Marketo Template 下载](https://schneider-electric.box.com/s/n1oxh462e6e07w68rphmr85f5ha8qeh9)
+
 ### 文件命名规则 ###
 
 #### Eg1：China_IBU_CN_201806_Innovation-OEM-IIANews（Innovation或者Ecostruxure活动增加活动名） ####
