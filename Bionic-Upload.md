@@ -13,7 +13,7 @@
 - ***Quantity***: 1.00
 - ***Country***: China
 - ***Business Unit***: (eg: IBC)
-- ***Schneider Campaign***:没有的话显示
+- ***Schneider Campaign***:没有的话显示SE-no campaign yet
 - ***Chargeback***: No
 - ***PO Number***	
 - ***Total Clicks***	
