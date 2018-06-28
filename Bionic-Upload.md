@@ -8,7 +8,7 @@
 - ***Ad Specs***:广告图片大小 (eg:200x273)
 - ***Start Date***：开始时间
 - ***End Date***：结束时间
-- ***End Date/Start Time***不用变，按默认的复制就行
+- ***End Date/Start Time*** 不用变，按默认的复制就行
 - ***Currency***: CNY	 
 - ***Rate Amount*** 投放的钱
 - ***Rate Type***: Each
