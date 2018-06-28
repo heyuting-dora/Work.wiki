@@ -15,6 +15,7 @@
 - ***Quantity***: 1.00
 - ***Country***: China
 - ***Business Unit***: 
+```
 All business units--指的是cross bu的
 Ecobuildings
 Energy：EBC
@@ -22,7 +23,7 @@ IT：ITD
 Industry OEM-BIC：IBC
 Partner Projects：PBC
 Retail
-
+```
 
 - ***Schneider Campaign***:没有的话显示SE-no campaign yet
 - ***Chargeback***: No	
