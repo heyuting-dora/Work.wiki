@@ -1,36 +1,6 @@
 [Marketo Template 下载](https://schneider-electric.box.com/s/n1oxh462e6e07w68rphmr85f5ha8qeh9)
 
-### 文件命名规则 ###
 
-#### Eg1：China_IBU_CN_201806_Innovation-OEM-IIANews（Innovation或者Ecostruxure活动增加活动名） ####
-#### Eg2: China_IBU_CN_201703_M580-BMJZ(-Social) #####
-
-
-***IBU***: 填写相对应的BU，如
-- All：Cross-BU（即无BU）
-- EBU：EBC
-- GS：GS
-- PB：PBC
-- IBU：IBC
-- R&EB：Retail & EcoBuildings
-
-
-***201806***：对应的时间
-
-***(Eg1)Innovation***: Ecostruxure或者Innovation活动添加对应名字
-
-***(Eg2)M580***：对应的产品名字
-
-***(Eg2)BMJZ***：对应的媒体简称
-
-***(Eg2)-Social***：如果是social活动，加上“-Social”
-
-```
-PS：
-- 产品名或者活动名之前均用英文"_", 之后用英文“-”
-- 首字母大写
-```
----
 
 ### 内容填写 ###
 
@@ -61,6 +31,34 @@ Only ITB 填1，其他BU不用填。
 ***Source Detail***：
 填写“产品-媒体名（-Social）
 
+---
+### 文件命名规则 ###
+
+#### Eg1：China_IBU_CN_201806_Innovation-OEM-IIANews（Innovation或者Ecostruxure活动增加活动名） ####
+#### Eg2: China_IBU_CN_201703_M580-BMJZ(-Social) #####
 
 
-文档会持续更新增加，如有问题，可邮件沟通或者提Issue均可，谢谢！
+***IBU***: 填写相对应的BU，如
+- All：Cross-BU（即无BU）
+- EBU：EBC
+- GS：GS
+- PB：PBC
+- IBU：IBC
+- R&EB：Retail & EcoBuildings
+
+
+***201806***：对应的时间
+
+***(Eg1)Innovation***: Ecostruxure或者Innovation活动添加对应名字
+
+***(Eg2)M580***：对应的产品名字
+
+***(Eg2)BMJZ***：对应的媒体简称
+
+***(Eg2)-Social***：如果是social活动，加上“-Social”
+
+```
+PS：
+- 产品名或者活动名之前均用英文"_", 之后用英文“-”
+- 首字母大写
+```
