@@ -1,2 +1,2 @@
-- [Marketo upload](https://github.com/heyuting-dora/Work/wiki/Marketo-Members-Upload)
-- [Bionic Upload](https://github.com/heyuting-dora/Work/wiki/Bionic-Upload)
+- [Marketo upload rule](https://github.com/heyuting-dora/Work/wiki/Marketo-Members-Upload)
+- [Bionic upload rule](https://github.com/heyuting-dora/Work/wiki/Bionic-Upload)
