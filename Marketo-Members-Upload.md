@@ -1,5 +1,5 @@
 ### Template ###
-- [Marketo Template 20190123版本](https://schneider-electric.box.com/s/8wwa9dmobvgmxnsuxfjq7onials1xrkq）
+- [Marketo Template 20190123版本](https://schneider-electric.box.com/s/8wwa9dmobvgmxnsuxfjq7onials1xrkq)
 - [Marketo Template 20180330版本](https://schneider-electric.box.com/s/n1oxh462e6e07w68rphmr85f5ha8qeh9)
 
 ### 内容填写 ###
