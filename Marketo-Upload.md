@@ -1,6 +1,4 @@
-[Marketo Template 下载](https://schneider-electric.box.com/s/n1oxh462e6e07w68rphmr85f5ha8qeh9)
-
-
+[Marketo Template 下载](https://schneider-electric.box.com/s/8wwa9dmobvgmxnsuxfjq7onials1xrkq)
 
 ### 内容填写 ###
 
@@ -15,15 +13,12 @@ Attention：
 ***Job Title/Job_Function/IAmA/Market_Segment***：
 按标准字段填写：表格中已做了Vlookup，转换之后粘贴成文字，删除中文即可
 
-***Country： CN***
-
-***Data_Center_Network***：    
-Only ITB 填1，其他BU不用填。
+***Country： CN*** CN表明是中国
 
 ***!! Unsubscribed***：         
 愿意接收的填写0，不愿意接收的填1，默认填0
 
-***ProgramMembershipStatus：Engaged***
+***ProgramMembershipStatus：Engaged***  上传用户默认的状态为Engaged
 
 ***Lead Source***： 
 线上广告等填写 “Advertising-Online”，Social的填写“Social” （首字母大写）
@@ -32,11 +27,10 @@ Only ITB 填1，其他BU不用填。
 填写“产品-媒体名（-Social）
 
 ---
-### 文件命名规则 ###
+### Marketo program 命名规则 ### File name
 
-#### Eg1：China_IBU_CN_201806_Innovation-OEM-IIANews（Innovation或者Ecostruxure活动增加活动名） ####
-#### Eg2: China_IBU_CN_201703_M580-BMJZ(-Social) #####
-
+#### Eg1：China_IBU_CN_201806_Campaign_Innovation-OEM-IIANews（Innovation或者Ecostruxure活动增加活动名） ####
+#### Eg2: China_IBU_CN_201703_Product_M580-BMJZ(-Social) #####
 
 ***IBU***: 填写相对应的BU，如
 - All：Cross-BU（即无BU）
@@ -46,8 +40,9 @@ Only ITB 填1，其他BU不用填。
 - IBU：IBC
 - R&EB：Retail & EcoBuildings
 
-
 ***201806***：对应的时间
+
+***Campaign/Product/Customer-Story***：program的性质（）
 
 ***(Eg1)Innovation***: Ecostruxure或者Innovation活动添加对应名字
 
