@@ -27,7 +27,7 @@ Attention：
 填写“产品-媒体名（-Social）
 
 ---
-### Marketo program 命名规则 ### File name
+### Marketo program 命名规则，同File name
 
 #### Eg1：China_IBU_CN_201806_Campaign_Innovation-OEM-IIANews（Innovation或者Ecostruxure活动增加活动名） ####
 #### Eg2: China_IBU_CN_201703_Product_M580-BMJZ(-Social) #####
