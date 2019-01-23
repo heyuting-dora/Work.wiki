@@ -44,7 +44,7 @@ Attention：
 
 ***201806***：对应的时间
 
-***Campaign/Product/Customer-Story***：program的性质（）
+***Campaign/Product/Customer-Story***：program的性质
 
 ***(Eg1)Innovation***: Ecostruxure或者Innovation活动添加对应名字
 
