@@ -6,7 +6,7 @@
 Attention：
 - 原则：按照内容填写的标准字段录入
 - 需填字段：标黄字段
-- 必填字段：邮箱，姓名，IAmA
+- 必填字段：邮箱，姓名，公司名称，手机or电话，IAmA，market segment
 - 字段须为英文：Job_title/Job_Function/State/IAmA/Market_Segment/Lead Source/Source Detail
 ```
 
