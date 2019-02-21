@@ -5,7 +5,7 @@
 - ***Program***：投放的媒体
 - ***Product***： 投放的产品
 - ***Channel***：  线上投放的媒体用Online Display（其他的可以找对应的）
-- ***Ad Specs***:广告图片大小 (eg:200x273)
+- ***Ad Specs***:广告图片大小 (eg:200x273)（_非必填_）
 - ***Start Date***：开始时间
 - ***End Date***：结束时间
 - ***End Date/Start Time*** 不用变，按默认的复制就行
