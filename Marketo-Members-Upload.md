@@ -36,11 +36,16 @@ Attention：
 
 ***IBU***: 填写相对应的BU，如
 - All：Cross-BU（即无BU）
-- EBU：EBC
-- GS：GS
-- PB：PBC
-- IBU：IBC
-- R&EB：Retail & EcoBuildings
+- MVC
+- GS
+- LVC
+- IAC
+- DEC
+- FD
+- HDC
+- NS
+- SC
+- SPC
 
 ***201806***：对应的时间
 
