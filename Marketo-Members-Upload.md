@@ -31,8 +31,7 @@ Attention：
 ---
 ### Marketo program 命名规则，同File name
 
-#### Eg1：China_IBU_CN_201806_Campaign_Innovation-OEM-IIANews（Innovation或者Ecostruxure活动增加活动名） ####
-#### Eg2: China_IBU_CN_201703_Product_M580-BMJZ(-Social) #####
+#### China_MVC_CN_201904_Product_M580-Chinapower(/-Social) ####
 
 ***IBU***: 填写相对应的BU，如
 - All：Cross-BU（即无BU）
@@ -51,16 +50,9 @@ Attention：
 
 ***Campaign/Product/Customer-Story***：program的性质
 
-***(Eg1)Innovation***: Ecostruxure或者Innovation活动添加对应名字
-
 ***(Eg2)M580***：对应的产品名字
 
-***(Eg2)BMJZ***：对应的媒体简称
+***(Eg2)Chinapower***：对应的媒体简称
 
 ***(Eg2)-Social***：如果是social活动，加上“-Social”
 
-```
-PS：
-- 产品名或者活动名之前均用英文"_", 之后用英文“-”
-- 首字母大写
-```
