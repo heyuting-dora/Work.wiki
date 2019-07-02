@@ -31,7 +31,7 @@ Attention：
 ---
 ### Marketo program 命名规则，同File name
 
-#### China_MVC_CN_201904_Product_M580-Chinapower(/-Social) ####
+#### China_MVC_CN_201904_Product_M580-Whitepaper-Chinapower(/-Social) ####
 
 ***IBU***: 填写相对应的BU，如
 - All：Cross-BU（即无BU）
