@@ -29,12 +29,12 @@ Attention：
 填写“产品-媒体名（-Social）
 
 ---
-### Marketo program 命名规则，同File name
+### Marketo program Naming
 
 #### China_MVC_CN_201904_Product_M580-Whitepaper-Chinapower(/-Social) ####
 
-***IBU***: 填写相对应的BU，如
-- All：Cross-BU（即无BU）
+***IBU***:BU name
+- All：Cross-BU
 - MVC
 - GS
 - LVC
@@ -46,13 +46,14 @@ Attention：
 - SC
 - SPC
 
-***201806***：对应的时间
+***201806***：YYYYMM
 
-***Campaign/Product/Customer-Story***：program的性质
+***Campaign/Product/Customer-Story***：program's type
 
-***(Eg2)M580***：对应的产品名字
+***M580***：Product name
 
-***(Eg2)Chinapower***：对应的媒体简称
+***Whitepaper***：Content
 
-***(Eg2)-Social***：如果是social活动，加上“-Social”
+***Chinapower***：Media name
 
+***-Social***：Social medai (same as media channel)
